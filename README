@@ -1,0 +1,7 @@
+A Simple Binary Search Tree Implementation
+
+Compile: clang -g -o example ./example.c ./bst.c
+
+Run: ./example
+
+Leak Checks: valgrind --leak-check=full --show-leak-kinds=all --track-origins=yes -s ./example
